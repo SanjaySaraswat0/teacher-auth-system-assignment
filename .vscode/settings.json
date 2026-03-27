@@ -1,0 +1,5 @@
+{
+    "intelephense.environment.phpVersion": "8.3.0",
+    "php.validate.executablePath": "C:\\Users\\sanjay saraswat\\AppData\\Local\\Microsoft\\WinGet\\Packages\\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe\\php.exe",
+    "php.validate.enable": true
+}
