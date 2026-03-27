@@ -157,3 +157,16 @@ teachers  (id, user_id[FK], university_name, gender, year_joined, subject, quali
 | `/users` | auth_user datatable |
 | `/teachers` | Teachers datatable (joined) |
 | `/teachers/add` | Add teacher form (both tables) |
+
+---
+
+## 📸 Screenshots
+
+**Dashboard:**  
+![Dashboard Page](./screenshots/dashboard.png)
+
+**Teachers Datatable:**  
+![Teachers Page](./screenshots/teachers.png)
+
+**Auth Users Datatable:**  
+![Users Page](./screenshots/users.png)
