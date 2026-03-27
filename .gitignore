@@ -1,0 +1,5 @@
+frontend/node_modules/
+backend/vendor/
+backend/writable/logs/
+frontend/dist/
+*.log
